@@ -1,3 +1,5 @@
+The complete source code is included BUILD.MD with this mod
+
 Connect your MIDI keyboard to the piano in the safehouse.
 Requirements
 
