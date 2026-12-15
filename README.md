@@ -1,5 +1,5 @@
 Connect your MIDI keyboard to the piano in the PAYDAY2 safehouse.
-![Uploading 218620_12.jpg…]()
+<img width="2560" height="1440" alt="218620_12" src="https://github.com/user-attachments/assets/28e24a32-17de-4c0f-9481-3a13a2a0d85a" />
 
 Requirements
 
