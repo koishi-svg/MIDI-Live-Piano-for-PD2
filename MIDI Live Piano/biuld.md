@@ -4,7 +4,7 @@
 
 The included `midi_bridge.exe` is a compiled executable generated from the provided Python source code, `midi_bridge.py`.
 
-The complete source code is included with this mod. The executable is provided for convenience so users do not need to install Python or manually install dependencies.
+The executable is provided for convenience so users do not need to install Python or manually install dependencies.
 
 ## Requirements
 
