@@ -1,6 +1,6 @@
-The complete source code is included BUILD.MD with this mod
-
 Connect your MIDI keyboard to the piano in the PAYDAY2 safehouse.
+![Uploading 218620_12.jpg…]()
+
 Requirements
 
 SuperBLT is REQUIRED! https://modworkshop.net/mod/58342
@@ -20,3 +20,4 @@ How to Use：
 Notes
 
 Keep midi_bridge.exe running while playing.
+The complete source code is included BUILD.MD with this mod
